@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SInteriorOrderData>
+    <startFrom value="2000" />
+    <filePathHash value="0" />
+    <proxies>
+        <Item>cs4_occl_04</Item>
+        <Item>cs4_occl_05</Item>
+        <Item>cs5_roads_long_0</Item>
+        <Item>lr_cs4_02_critical_5</Item>
+        <Item>cs5_roads_strm_0</Item>
+        <Item>hei_cs2_roads</Item>
+        <Item>lr_cs4_02_long_4</Item>
+        <Item>Map_wre_1</Item>
+        <Item>lr_cs4_02</Item>
+        <Item>lr_cs4_02_strm_7</Item>
+        <Item>apa_distlodlights_medium004</Item>
+        <Item>distlodlights_medium004</Item>
+        <Item>hei_distlodlights_medium004</Item>
+        <Item>apa_lodlights_medium004</Item>
+        <Item>ULG_Car_showroom</Item>
+        <Item>hei_lodlights_medium004</Item>
+        <Item>lodlights_medium004</Item>
+        <Item>vw_lodlights_medium004</Item>
+        <Item>vw_distlodlights_medium004</Item>
+        <Item>sny3ya_milo_</Item>
+    </proxies>
+</SInteriorOrderData>
